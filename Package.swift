@@ -82,33 +82,33 @@ let package = Package(
         // Internal Frameworks
         .binaryTarget(
             name: "NXMCore",
-            url: "https://cs-sdk.main0.api.rtc.prd.euw1.vonagenetworks.net/public/2.11.3/ios/SPM-NXMCore-2.11.3-Release.zip",
-            checksum: "df36bca351b3ddb0cdaa9e1a9405ef3658fdf51ba744eb28b5db669cb6d0b2c5"
+            url: "https://cs-sdk.main0.api.rtc.prd.euw1.vonagenetworks.net/public/2.11.4/ios/SPM-NXMCore-2.11.4-Release.zip",
+            checksum: "a9ca94dd3418c4f0bf5461470b7d8ee20cc700262cb1775dcad20266f6751890"
         ),
         .binaryTarget(
             name: "VonageClientSDKCore",
-            url: "https://cs-sdk.main0.api.rtc.prd.euw1.vonagenetworks.net/public/2.11.3/ios/SPM-VonageClientSDKCore-2.11.3-Release.zip",
-            checksum: "a621d94e00388f586f835d0e2b7d0f5dad728bb47feaf3a80b69119a694f26d5"
+            url: "https://cs-sdk.main0.api.rtc.prd.euw1.vonagenetworks.net/public/2.11.4/ios/SPM-VonageClientSDKCore-2.11.4-Release.zip",
+            checksum: "8dcc26681896d90b945e7455fe80d757e6a6e300e870ed1d1ab5c72c7e5c5508"
         ),
         .binaryTarget(
             name: "VonageClientSDKVoice",
-            url: "https://cs-sdk.main0.api.rtc.prd.euw1.vonagenetworks.net/public/2.11.3/ios/SPM-VonageClientSDKVoice-2.11.3-Release.zip",
-            checksum: "d783df74c2da1924e8c823d72a9d9ad135e5fa9581b469269cc46c9d9db292cb"
+            url: "https://cs-sdk.main0.api.rtc.prd.euw1.vonagenetworks.net/public/2.11.4/ios/SPM-VonageClientSDKVoice-2.11.4-Release.zip",
+            checksum: "382c203af02c2d721137fc5941e328df3dcd3a1c670bb41bdb45fa7327430c7f"
         ),
         .binaryTarget(
             name: "VonageClientSDKEmergency",
-            url: "https://cs-sdk.main0.api.rtc.prd.euw1.vonagenetworks.net/public/2.11.3/ios/SPM-VonageClientSDKEmergency-2.11.3-Release.zip",
-            checksum: "f28d70304be1185e0d6ac27d82ed5a5524843af6656790255d0f3c8947c8ff30"
+            url: "https://cs-sdk.main0.api.rtc.prd.euw1.vonagenetworks.net/public/2.11.4/ios/SPM-VonageClientSDKEmergency-2.11.4-Release.zip",
+            checksum: "6a167cbc570e70afbd9b0b575f0a9bcb18fda355c0dcffb23e3f690c7a5d5995"
         ),
         .binaryTarget(
             name: "VonageClientSDKChat",
-            url: "https://cs-sdk.main0.api.rtc.prd.euw1.vonagenetworks.net/public/2.11.3/ios/SPM-VonageClientSDKChat-2.11.3-Release.zip",
-            checksum: "ab41c9bb78caec3d6461797c93bac33f00957a7a6499e4a68873aa81f7d07d22"
+            url: "https://cs-sdk.main0.api.rtc.prd.euw1.vonagenetworks.net/public/2.11.4/ios/SPM-VonageClientSDKChat-2.11.4-Release.zip",
+            checksum: "de7583f6614c0504f9ff134f3d2f7e7607d57a977a1af4a2116d9fd9bebc451c"
         ),
         .binaryTarget(
             name: "VonageClientSDK",
-            url: "https://cs-sdk.main0.api.rtc.prd.euw1.vonagenetworks.net/public/2.11.3/ios/SPM-VonageClientSDK-2.11.3-Release.zip",
-            checksum: "23cda8a5d2e2c3eec521540cd7fc4daef960a76c7f08942a8a2c14d19275ff53"
+            url: "https://cs-sdk.main0.api.rtc.prd.euw1.vonagenetworks.net/public/2.11.4/ios/SPM-VonageClientSDK-2.11.4-Release.zip",
+            checksum: "8647c869b80ac2b8a7136f18f75ffe76ae9f7f07ee78270797ce9c13458b398b"
         ),
     ]
 )
